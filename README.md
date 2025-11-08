@@ -1,3 +1,3 @@
 # practice-times
 This is my first Git Repository.
-Author - Muhammad Ahmed
+Author - Ahmed (Practice Git)
